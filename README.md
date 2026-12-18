@@ -8,7 +8,7 @@ Three private AI security assistants that run **fully on your own computer** wit
 | Incident Response Expert | `sec-ir-expert` | auth.log, syslog, Windows events, firewall, EDR and cloud audit logs |
 | Source Code Reviewer | `sec-code-reviewer` | Source code, Dockerfiles, Terraform, Kubernetes YAML |
 
-![Local Security Expert web UI](docs/images/10-vuln-review.png)
+![Local Security Expert web UI](docs/images/09-first-question.png)
 
 ## Features
 
@@ -65,8 +65,8 @@ Open **http://127.0.0.1:7860**. New to this? Follow the **[step-by-step guide](d
 | | |
 |---|---|
 | ![Prerequisite check](docs/images/01-prereq-check.png) | ![Building the experts](docs/images/02-create-models.png) |
-| ![Incident response](docs/images/11-ir-review.png) | ![Code review](docs/images/12-code-review.png) |
-| ![Prompt injection test](docs/images/13-injection-test.png) | ![Tests passing](docs/images/05-tests.png) |
+| ![Home screen](docs/images/07-ui-home.png) | ![Deep reasoning answer](docs/images/09-first-question.png) |
+| ![Localhost only](docs/images/08-localhost-only.png) | ![Tests passing](docs/images/05-tests.png) |
 
 ## Project layout
 
