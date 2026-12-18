@@ -57,12 +57,10 @@ Two things to notice:
 
 My target machine is a desktop with an **NVIDIA RTX 3060 (12 GB VRAM), 16 GB RAM and a 2 TB SSD**, running **Ubuntu Desktop 26.04 LTS**.
 
-| Item | Minimum | Recommended |
-|---|---|---|
-| CPU | 64-bit x86, 4 cores | 6 cores or more |
-| RAM | 8 GB | 16 GB |
-| GPU | None (CPU works, slowly) | NVIDIA with 12 GB VRAM, driver 550 or newer |
-| Disk | 20 GB free | 50 GB SSD |
+* **CPU:** 64-bit x86 with 4 cores minimum, 6 or more recommended.
+* **RAM:** 8 GB minimum, 16 GB recommended.
+* **GPU:** optional (CPU works, slowly). Recommended: an NVIDIA card with 12 GB VRAM and driver 550 or newer.
+* **Disk:** 20 GB free minimum, a 50 GB SSD recommended.
 
 Why 12 GB of VRAM is the sweet spot: the base model `qwen3.5:9b` is **6.6 GB** on disk (9 billion parameters, 4-bit Q4_K_M quantization). Loaded with a 32,768 token context window, Ollama reported **7.4 GB** in my lab. That fits a 12 GB card with room to spare, so the whole model runs on the GPU.
 
@@ -70,14 +68,12 @@ Can you run it without a GPU? Yes. My screenshot lab was a 4 core cloud VM with 
 
 ### Software
 
-| Software | Version I used | Why |
-|---|---|---|
-| Ubuntu | 26.04 LTS (target), 24.04 LTS (lab) | Any modern 64-bit Linux works |
-| NVIDIA driver | 550 or newer | Ollama's minimum for NVIDIA GPUs |
-| Ollama | 0.40.23 | `qwen3.5` models need 0.30.0 or newer |
-| Python | 3.13 and 3.14 tested | Ubuntu 26.04 ships Python 3.14 |
-| Python packages | gradio 6.34.0, ollama 0.6.5, pypdf 7.4.1 | Pinned for repeatable installs |
-| zstd | Ubuntu package | The Ollama installer needs it (more on this below) |
+* **Ubuntu:** 26.04 LTS on my target machine, 24.04 LTS in my screenshot lab. Any modern 64-bit Linux works.
+* **NVIDIA driver:** 550 or newer, Ollama's minimum for NVIDIA GPUs.
+* **Ollama:** I used 0.40.23. The `qwen3.5` models need 0.30.0 or newer.
+* **Python:** 3.13 and 3.14 tested. Ubuntu 26.04 ships Python 3.14.
+* **Python packages:** gradio 6.34.0, ollama 0.6.5 and pypdf 7.4.1, pinned for repeatable installs.
+* **zstd:** the Ollama installer needs it (more on this below).
 
 ---
 
